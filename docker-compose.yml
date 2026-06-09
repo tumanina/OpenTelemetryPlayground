@@ -1,0 +1,34 @@
+services:
+  orders.api:
+    build:
+      context: .
+      dockerfile: Orders.Api/Dockerfile
+    container_name: orders-api
+    depends_on:
+      - jaeger
+  payment.api:
+    build:
+      context: .
+      dockerfile: Payment.Api/Dockerfile
+    container_name: payment-api
+    depends_on:
+      - jaeger
+  warehouse.api:
+    build:
+      context: .
+      dockerfile: Warehouse.Api/Dockerfile
+    container_name: warehouse-api
+    depends_on:
+      - jaeger
+  price.api:
+    build:
+      context: .
+      dockerfile: Price.Api/Dockerfile
+    container_name: price-api
+    depends_on:
+      - jaeger
+  jaeger:
+    image: jaegertracing/opentelemetry-all-in-one:latest
+    ports:
+      - "16686:16686"
+      - "4317:4317"

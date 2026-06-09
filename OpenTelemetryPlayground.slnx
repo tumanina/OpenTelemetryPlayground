@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Configurations/Telemetry.csproj" Id="23a7bc13-d710-4e63-8283-3fb4974c6493" />
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="Orders.Api/Orders.Api.csproj" />
+  <Project Path="Payment.Api/Payment.Api.csproj" Id="697e9adb-e1ef-446e-8c40-68140e95acc9" />
+  <Project Path="Price.Api/Price.Api.csproj" Id="02290b1e-8922-41cc-9137-f3b997144284" />
+  <Project Path="Warehouse.Api/Warehouse.Api.csproj" Id="1ec99339-4062-4943-ade2-f705f682d37c" />
+</Solution>
