@@ -9,6 +9,6 @@ Jaeger UI: http://localhost:16686/search
 
 ### Tracing (Jaeger UI)
 
-<img width="916" height="323" alt="image" src="https://github.com/user-attachments/assets/09c64780-7d75-4811-a723-bc90e68ea92a" />
+<img width="937" height="524" alt="image" src="https://github.com/user-attachments/assets/8be1e9ff-ae31-4316-9fe7-b1ce0fdcc046" />
 
-<img width="958" height="321" alt="image" src="https://github.com/user-attachments/assets/c6b97742-0e10-4370-8eff-86fa2cc3ce8c" />
+<img width="942" height="442" alt="image" src="https://github.com/user-attachments/assets/0364fd16-c7d0-4a92-a1a0-a2669257670b" />
